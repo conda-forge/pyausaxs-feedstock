@@ -202,4 +202,5 @@ Feedstock Maintainers
 =====================
 
 * [@backmari](https://github.com/backmari/)
+* [@klytje](https://github.com/klytje/)
 
